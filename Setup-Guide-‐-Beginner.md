@@ -47,7 +47,7 @@ Scroll down, and click "Continue to Dashboard".
 You should then be taken to this page. The highlighted text is the domain name of your live website. Click it, and you'll be taken to your empty website!
 ![image](https://github.com/user-attachments/assets/e8f5a077-9824-4c2a-af59-e64a06109e4a)
 
-### OPTIONAL:
+### OPTIONAL: Changing the Domain Name
 **If you would like to change the domain name,** select "settings" in the top navigation.
 ![image](https://github.com/user-attachments/assets/f8a19826-5bdb-497d-87e2-5e3468707fcb)
 
