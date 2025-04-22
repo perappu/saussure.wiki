@@ -73,4 +73,4 @@ You can restrict access to specific usernames on your copy of Saussure by config
 
 If you wish to use S3 for image hosting, you must self-host your own copy of Saussure. 
 
-**All accounts authorized to use your copy of Saussure will utilize your configured S3.** This is because it's frankly not secure to store S3 credentials outside of  To account for this, you must also configure usernames that are allowed to log in.
+**All accounts authorized to use your copy of Saussure will utilize your configured S3.** This is because it's frankly not secure to store S3 credentials outside of environment variables, so it can not be done on a user-by-user basis. To account for this, you must also configure usernames that are allowed to log in.
