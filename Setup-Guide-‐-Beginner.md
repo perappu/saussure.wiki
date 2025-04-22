@@ -13,7 +13,7 @@ Saussure can be used completely free. There are _tons_ of places that host stati
 Start by creating your own GitHub account, if you don't have one already. Next, go to [this repository](https://github.com/perappu/saussure-11ty) and click "Fork" in the top right.
 ![image](https://github.com/user-attachments/assets/d4a343de-6b4f-48bb-a576-84c203efe1af)
 
-Call it whatever you'd like, but pick something logical and easy to remember.
+Call it whatever you'd like, but pick something logical and easy to remember. Make sure you check **public** repository.
 
 ## Hosting the Repository
 
