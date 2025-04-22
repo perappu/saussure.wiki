@@ -29,6 +29,7 @@ Your SSG must be able to parse markdown files with HTML, as that is how Saussure
 Characters and literature are named by index, eg. 1.md, 2.md, etc. Images are stored according to filename + '.md' extension.
 
 This is the format followed for character MD files:
+
 ```
 ---
 name: [Name]
@@ -41,6 +42,7 @@ folder: [Folder Name]
 ```
 
 The format for images:
+```
 ---
 character: [Filename for the character, such as 1.md or 2.md]
 file: [Direct filename of the image with no path]
